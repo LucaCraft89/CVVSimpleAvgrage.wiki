@@ -46,6 +46,13 @@ docker compose up -d
 ```
 NOTE: Logs are not yet implemented
 
+The web interface should not be available at port 5000 on all interfaces of the machine.
+
+NOTE: On Ubuntu or if you have ufw installed you may need to run the following command to allow port 5000 thru the firewall.
+```bash
+ufw allow 5000
+```
+
 ## Troubleshooting
 
 If you encounter any issues, please check the error messages and ensure that you didn't get any error during the process.
